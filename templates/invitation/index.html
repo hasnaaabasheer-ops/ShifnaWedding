@@ -1,0 +1,301 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#641c35">
+
+    <title>Shifna &amp; Shinsar | Wedding Invitation</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body>
+
+    <!-- OPENING INVITATION -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+
+        <div class="hero-frame">
+            <div class="hero-content">
+                <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+                <span class="eyebrow">TOGETHER WITH THEIR FAMILIES</span>
+
+                <p class="invite-text">
+                    Request the pleasure of your company
+                    as they celebrate the beginning of
+                    their beautiful journey together.
+                </p>
+
+                <h1>
+                    Shifna
+                    <span>&amp;</span>
+                    Shinsar
+                </h1>
+
+                <div class="hero-ornament"><span>✧</span></div>
+
+                <p class="hero-date">24 · 12 · 2026</p>
+
+                <button class="open-btn" id="openInvitation" type="button">
+                    OPEN INVITATION
+                </button>
+            </div>
+        </div>
+
+        <div class="hero-bottom">A BEAUTIFUL BEGINNING</div>
+    </section>
+
+
+    <!-- MAIN INVITATION -->
+    <main id="invitationContent" class="{% if not open_invitation %}hidden{% endif %}">
+
+        <!-- FAMILIES -->
+        <section class="families section marble-section">
+            <div class="section-heading">
+                <span class="small-label">WITH LOVE AND BLESSINGS</span>
+                <h2>The Families</h2>
+                <p>Two families, one beautiful celebration</p>
+                <div class="heading-ornament">✧</div>
+            </div>
+
+            <div class="family-grid">
+                <article class="family-card">
+                    <span class="card-label">THE BRIDE</span>
+                    <h3>Shifna</h3>
+                    
+                    <div class="gold-line"></div>
+                    <p>Beloved daughter of</p>
+
+                    <p>Basheer</p>
+
+                    <p>Mymoona</p>
+                    <p class="family-address">With love and blessings</p>
+                </article>
+
+                <article class="family-card">
+                    <span class="card-label">THE GROOM</span>
+                    <h3>Shinsar</h3>
+                    
+                    <div class="gold-line"></div>
+                    <p>Beloved son of</p>
+
+                    <p>Hussain</p>
+                    <p>Jameela</p>
+                    <p class="family-address">With love and blessings</p>
+                </article>
+            </div>
+        </section>
+
+
+        <!-- COUPLE PHOTO -->
+        <section class="couple-section section">
+            <div class="photo-heading">
+                <span class="small-label">A JOURNEY OF LOVE</span>
+                <h2>Two Hearts, One Journey</h2>
+            </div>
+
+            <div class="couple-photo">
+                <img src="{% static 'images/couple.jpg' %}" alt="Shifna and Shimsa" class="couple-image"
+                    onerror="this.style.display='none'; document.getElementById('photoFallback').style.display='flex';">
+
+                <div class="photo-fallback" id="photoFallback">
+                    <span>✧</span>
+                    
+                    <small>static/images/couple.jpg</small>
+                </div>
+
+                <div class="couple-photo-overlay"></div>
+
+                <div class="couple-caption">
+                    <span>THE BEGINNING OF FOREVER</span>
+                    <h2>Shifna &amp; Shinsar</h2>
+                    <p>24 · December · 2026</p>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- COUNTDOWN -->
+        <section class="countdown-section section marble-section">
+            <div class="section-heading">
+                <span class="small-label">OUR SPECIAL DAY</span>
+                <h2>Counting Down</h2>
+                <p>Until we begin our forever</p>
+                <div class="heading-ornament">✧</div>
+            </div>
+
+            <div class="countdown-grid">
+                <div class="count-box">
+                    <h3 id="days">00</h3>
+                    <span>DAYS</span>
+                </div>
+                <div class="count-box">
+                    <h3 id="hours">00</h3>
+                    <span>HOURS</span>
+                </div>
+                <div class="count-box">
+                    <h3 id="minutes">00</h3>
+                    <span>MINUTES</span>
+                </div>
+                <div class="count-box">
+                    <h3 id="seconds">00</h3>
+                    <span>SECONDS</span>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- CELEBRATION -->
+        <section class="celebration section">
+            <div class="section-heading">
+                <span class="small-label">JOIN US ON OUR SPECIAL DAY</span>
+                <h2>The Celebration</h2>
+                <p>A day made even more special with your presence</p>
+                <div class="heading-ornament">✧</div>
+            </div>
+
+            <div class="event-card">
+                <span class="event-type">THE WEDDING CEREMONY</span>
+                <h3>Wedding Day</h3>
+                <div class="event-divider"></div>
+
+                <div class="event-detail">
+                    <span class="detail-icon">✧</span>
+                    <div>
+                        <small>DATE</small>
+                        <p>Thursday, 24 December 2026</p>
+                    </div>
+                </div>
+
+                <div class="event-detail">
+                    <span class="detail-icon">✧</span>
+                    <div>
+                        <small>TIME</small>
+                        <p>10:00 AM</p>
+                    </div>
+                </div>
+
+                <div class="event-detail">
+                    <span class="detail-icon">✧</span>
+                    <div>
+                        <small>VENUE</small>
+                        <p>K K M Auditorium</p>
+                    </div>
+                </div>
+
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=K+K+M+Auditorium+Kerala" target="_blank"
+                    rel="noopener noreferrer" class="maps-btn">
+                    OPEN GOOGLE MAPS
+                </a>
+            </div>
+        </section>
+
+
+        <!-- RSVP -->
+
+        <!-- RSVP -->
+        <section class="rsvp-section section marble-section" id="rsvp">
+
+            <div class="section-heading">
+                <span class="small-label">KINDLY RESPOND</span>
+                <h2>RSVP</h2>
+                <p>Your presence will truly mean a lot to us</p>
+                <div class="heading-ornament">✧</div>
+            </div>
+
+            {% if submitted %}
+
+            <div class="rsvp-success">
+                <span class="success-ornament">✧</span>
+                <h3>Thank You!</h3>
+                <p>Your response has been received.</p>
+                <p>We are grateful for your love and blessings.</p>
+                <span class="success-names">Shifna &amp; Shinsar</span>
+            </div>
+
+            {% else %}
+
+            <form method="POST" action="{% url 'home' %}" class="rsvp-form">
+                {% csrf_token %}
+
+                <label>WILL YOU ATTEND?</label>
+
+                <div class="attendance-options">
+                    <label class="option">
+                        <input type="radio" name="attendance" value="yes" required>
+                        <span>Joyfully Accept ♡</span>
+                    </label>
+
+                    <label class="option">
+                        <input type="radio" name="attendance" value="no" required>
+                        <span>Regretfully Decline</span>
+                    </label>
+                </div>
+
+                <label for="guestName">YOUR NAME</label>
+                <input type="text" id="guestName" name="name" placeholder="Enter your name" maxlength="150" required>
+
+                <label for="guestCount">NUMBER OF GUESTS</label>
+                <select name="number_of_guests" id="guestCount">
+                    <option value="1">1 Guest</option>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="5">5 Guests</option>
+                </select>
+
+                <label for="guestMessage">MESSAGE (OPTIONAL)</label>
+                <textarea name="message" id="guestMessage" rows="4" placeholder="Send us a little wish..."></textarea>
+
+                <button type="submit" class="submit-btn">SEND RSVP</button>
+            </form>
+
+            {% endif %}
+
+            {% if messages %}
+            <div class="messages">
+                {% for message in messages %}
+                <p class="{{ message.tags }}">{{ message }}</p>
+                {% endfor %}
+            </div>
+            {% endif %}
+
+        </section>
+
+
+
+        <!-- THANK YOU -->
+        <section class="thankyou-section">
+            <span class="small-label">WITH LOVE AND GRATITUDE</span>
+            <h2>Thank You</h2>
+
+            <p>
+                Your presence and prayers on our special day
+                are the greatest gift we could ask for.
+            </p>
+
+            <h3>Shifna &amp; Shinsar</h3>
+            <span class="footer-date">24 · 12 · 2026</span>
+
+            <div class="footer-line"></div>
+            <small>MADE WITH LOVE</small>
+        </section>
+
+    </main>
+
+    <script src="{% static 'js/script.js' %}"></script>
+
+
+</body>
+
+</html>

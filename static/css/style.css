@@ -1,0 +1,1158 @@
+
+/* =========================================
+   SHIFNA & SHIMSA — MARBLE WEDDING
+   ========================================= */
+
+:root {
+    --burgundy: #641c35;
+    --deep-burgundy: #451526;
+    --wine: #762b43;
+    --dusty-rose: #c18d91;
+    --soft-rose: #ead4d2;
+    --pale-rose: #f7eded;
+    --ivory: #fffaf4;
+    --champagne: #e8d2aa;
+    --gold: #c7a66e;
+    --dark-gold: #987448;
+    --text: #65444a;
+    --muted: #987b7c;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 20px;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text);
+    background: var(--ivory);
+    overflow-x: hidden;
+}
+
+button, input, select, textarea {
+    font: inherit;
+}
+
+button, a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    text-decoration: none;
+}
+
+.hidden {
+    display: none !important;
+}
+
+::selection {
+    background: var(--dusty-rose);
+    color: white;
+}
+
+
+/* =========================================
+   OPENING INVITATION
+   ========================================= */
+
+.hero {
+    min-height: 100vh;
+    min-height: 100svh;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 35px 18px;
+    text-align: center;
+    overflow: hidden;
+
+    background:
+        linear-gradient(rgba(55, 15, 31, .22), rgba(55, 15, 31, .34)),
+        url('../images/marble.jpg') center center / cover no-repeat;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at center, transparent 20%, rgba(48, 13, 28, .24)),
+        linear-gradient(120deg, rgba(75, 19, 40, .12), transparent, rgba(65, 17, 35, .18));
+}
+
+.hero-frame {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 780px);
+    padding: 12px;
+    border: 1px solid rgba(244, 219, 176, .85);
+}
+
+.hero-content {
+    padding: 65px 35px;
+    border: 1px solid rgba(244, 219, 176, .45);
+    animation: heroAppear 1.3s ease both;
+}
+
+.arabic {
+    color: var(--ivory);
+    font-size: 29px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.eyebrow, .small-label {
+    display: block;
+    color: var(--champagne);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 4px;
+    line-height: 1.9;
+}
+
+.invite-text {
+    max-width: 390px;
+    margin: 25px auto;
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 2.3;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    color: var(--champagne);
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(68px, 10vw, 110px);
+    font-weight: 400;
+    line-height: 1;
+    margin: 25px 0;
+    text-shadow: 0 3px 20px rgba(54, 14, 30, .3);
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--champagne);
+    font-size: .65em;
+    margin: 5px 0;
+}
+
+.hero-ornament {
+    color: var(--champagne);
+    font-size: 20px;
+    margin: 22px 0;
+}
+
+.hero-date {
+    color: var(--ivory);
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin: 25px 0 32px;
+}
+
+.open-btn {
+    padding: 16px 38px;
+    color: var(--ivory);
+    background: rgba(75, 22, 41, .35);
+    border: 1px solid var(--champagne);
+    font-size: 9px;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: .35s ease;
+}
+
+.open-btn:hover {
+    background: var(--champagne);
+    color: var(--deep-burgundy);
+    transform: translateY(-3px);
+}
+
+.open-btn:disabled {
+    opacity: .7;
+    cursor: default;
+    transform: none;
+}
+
+.hero-bottom {
+    position: absolute;
+    z-index: 2;
+    bottom: 55px;
+    color: var(--ivory);
+    font-size: 8px;
+    letter-spacing: 5px;
+    text-align: center;
+    width: 100%;
+}
+
+
+/* =========================================
+   SHARED SECTION STYLES
+   ========================================= */
+
+.section {
+    position: relative;
+    padding: 105px 7%;
+}
+
+.section-heading {
+    text-align: center;
+    margin: 0 auto 60px;
+}
+
+.section-heading .small-label {
+    color: var(--dark-gold);
+}
+
+.section-heading h2 {
+    color: var(--burgundy);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(43px, 6vw, 66px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 14px 0;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 300;
+    line-height: 2;
+    letter-spacing: 1px;
+}
+
+.heading-ornament {
+    color: var(--gold);
+    font-size: 20px;
+    margin-top: 22px;
+}
+
+.marble-section {
+    background:
+        linear-gradient(rgba(255, 250, 246, .87), rgba(255, 248, 244, .92)),
+        url('../images/marble.jpg') center center / cover;
+}
+
+
+/* =========================================
+   FAMILIES
+   ========================================= */
+
+.families {
+    background-color: var(--pale-rose);
+}
+
+.family-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    width: 100%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.family-card {
+    position: relative;
+    padding: 58px 30px;
+    text-align: center;
+    background: rgba(255, 250, 246, .92);
+    border: 1px solid rgba(199, 166, 110, .65);
+    box-shadow: 0 15px 45px rgba(91, 36, 51, .08);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.family-card::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(199, 166, 110, .28);
+    pointer-events: none;
+}
+
+.family-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 22px 50px rgba(91, 36, 51, .13);
+}
+
+.card-label {
+    color: var(--dark-gold);
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.family-card h3 {
+    color: var(--burgundy);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-top: 13px;
+}
+
+.gold-line {
+    width: 55px;
+    height: 1px;
+    background: var(--gold);
+    margin: 28px auto;
+}
+
+.family-card p {
+    color: var(--burgundy);
+    font-size: 11px;
+    line-height: 2.3;
+    font-weight: 300;
+}
+
+.family-card strong {
+    color: var(--burgundy);
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.family-card .family-address {
+    margin-top: 15px;
+    font-style: italic;
+}
+
+
+/* =========================================
+   COUPLE PHOTO
+   ========================================= */
+
+.couple-section {
+    background:
+        radial-gradient(ellipse at top, #762b43 0%, #451526 70%);
+    padding: 90px 8%;
+}
+
+.photo-heading {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.photo-heading .small-label {
+    color: var(--champagne);
+}
+
+.photo-heading h2 {
+    color: var(--ivory);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 54px);
+    font-weight: 400;
+    margin-top: 12px;
+}
+
+.couple-photo {
+    position: relative;
+    width: 100%;
+    max-width: 900px;
+    height: 650px;
+    margin: auto;
+    overflow: hidden;
+    isolation: isolate;
+    border: 1px solid rgba(226, 192, 136, .8);
+    background: #6b3b4b;
+    box-shadow: 0 20px 65px rgba(20, 5, 12, .35);
+}
+
+.couple-image {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center 40%;
+}
+
+.photo-fallback {
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    color: var(--champagne);
+    background: linear-gradient(135deg, #762b43, #451526);
+    text-align: center;
+}
+
+.photo-fallback span {
+    font-size: 40px;
+}
+
+.photo-fallback p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+}
+
+.photo-fallback small {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.couple-photo-overlay {
+    position: absolute;
+    z-index: 1;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(
+        to top,
+        rgba(40, 9, 23, .83),
+        rgba(40, 9, 23, .12) 55%,
+        transparent 100%
+    );
+}
+
+.couple-photo::after {
+    content: "";
+    position: absolute;
+    z-index: 3;
+    inset: 10px;
+    border: 1px solid rgba(255, 242, 218, .48);
+    pointer-events: none;
+}
+
+.couple-caption {
+    position: absolute;
+    z-index: 4;
+    bottom: 55px;
+    left: 15px;
+    right: 15px;
+    text-align: center;
+    color: var(--ivory);
+}
+
+.couple-caption span {
+    color: var(--champagne);
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.couple-caption h2 {
+    color: var(--ivory);
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(42px, 6vw, 65px);
+    font-weight: 400;
+    margin: 17px 0;
+}
+
+.couple-caption p {
+    color: var(--champagne);
+    font-size: 10px;
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   COUNTDOWN
+   ========================================= */
+
+.countdown-section {
+    background:
+        linear-gradient(rgba(255, 246, 242, .88), rgba(255, 246, 242, .93)),
+        url('../images/marble.jpg') center / cover;
+}
+
+.countdown-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 160px));
+    justify-content: center;
+    gap: 22px;
+    margin-top: 35px;
+}
+
+.count-box {
+    min-width: 0;
+    min-height: 150px;
+    padding: 25px 12px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+
+    background: #692039;
+
+    border: 1px solid rgba(195, 139, 41, 0.95);
+    outline: 1px solid rgba(189, 140, 56, 0.75);
+    outline-offset: 5px;
+
+    box-shadow: 0 8px 25px rgba(70, 22, 39, 0.12);
+    transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.count-box {
+    position: relative;
+}
+
+.count-box::after {
+    content: "";
+    position: absolute;
+    inset: 6px;
+    border: 1px solid #b5965d;
+    pointer-events: none;
+}
+
+.count-box:hover {
+    background: #451526;
+    transform: translateY(-5px);
+}
+
+.count-box h3 {
+    color: #f4dfb8;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+    margin: 0;
+}
+
+.count-box span {
+    color: #fff0d5;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 15px;
+}
+
+.count-box span {
+    display: block;
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    margin-top: 15px;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+    .countdown-grid {
+        grid-template-columns: repeat(2, minmax(0, 140px));
+        gap: 18px;
+    }
+
+    .count-box {
+        min-height: 125px;
+        padding: 20px 10px;
+    }
+
+    .count-box h3 {
+        font-size: 40px;
+    }
+}
+
+
+/* =========================================
+   CELEBRATION
+   ========================================= */
+
+.celebration {
+    background-color: var(--pale-rose);
+    background-image:
+        radial-gradient(circle at 10% 15%, rgba(193, 141, 145, .15), transparent 35%),
+        radial-gradient(circle at 90% 85%, rgba(199, 166, 110, .14), transparent 35%);
+}
+
+.event-card {
+    position: relative;
+    max-width: 590px;
+    margin: auto;
+    padding: 60px 45px;
+    text-align: center;
+    background: rgba(255, 250, 246, .95);
+    border: 1px solid var(--gold);
+    box-shadow: 0 18px 55px rgba(85, 34, 49, .1);
+}
+
+.event-card::before {
+    content: "";
+    position: absolute;
+    inset: 9px;
+    border: 1px solid rgba(199, 166, 110, .35);
+    pointer-events: none;
+}
+
+.event-type {
+    color: var(--dark-gold);
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.event-card h3 {
+    color: var(--burgundy);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 48px;
+    font-weight: 400;
+    margin: 20px 0;
+}
+
+.event-divider {
+    width: 60px;
+    height: 1px;
+    background: var(--gold);
+    margin: 30px auto;
+}
+
+.event-detail {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 350px;
+    margin: 28px auto;
+    text-align: left;
+}
+
+.detail-icon {
+    color: var(--gold);
+    font-size: 25px;
+}
+
+.event-detail small {
+    display: block;
+    color: var(--dark-gold);
+    font-size: 8px;
+    letter-spacing: 3px;
+}
+
+.event-detail p {
+    color: var(--text);
+    font-size: 11px;
+    line-height: 1.8;
+    margin-top: 7px;
+}
+
+.maps-btn {
+    display: inline-block;
+    position: relative;
+    z-index: 2;
+    padding: 15px 35px;
+    margin-top: 25px;
+    color: var(--ivory);
+    background: var(--burgundy);
+    border: 1px solid var(--gold);
+    font-size: 9px;
+    letter-spacing: 2px;
+    transition: .35s ease;
+}
+
+.maps-btn:hover {
+    color: var(--deep-burgundy);
+    background: var(--gold);
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   RSVP
+   ========================================= */
+
+.rsvp-section {
+    background:
+        linear-gradient(rgba(255, 246, 242, .91), rgba(255, 246, 242, .94)),
+        url('../images/marble.jpg') center / cover;
+}
+
+.rsvp-form {
+    max-width: 560px;
+    margin: auto;
+    padding: 50px 45px;
+    background: rgba(255, 250, 246, .97);
+    border: 1px solid rgba(199, 166, 110, .7);
+    box-shadow: 0 18px 55px rgba(80, 31, 45, .1);
+}
+
+.rsvp-form > label {
+    display: block;
+    margin: 23px 0 12px;
+    color: var(--burgundy);
+    font-size: 9px;
+    font-weight: 500;
+    letter-spacing: 2px;
+}
+
+.rsvp-form input[type="text"],
+.rsvp-form select,
+.rsvp-form textarea {
+    display: block;
+    width: 100%;
+    padding: 15px;
+    color: var(--text);
+    background: #fffdfb;
+    border: 1px solid #e6d2ce;
+    border-radius: 0;
+    outline: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    transition: border-color .3s ease, box-shadow .3s ease;
+}
+
+.rsvp-form input:focus,
+.rsvp-form select:focus,
+.rsvp-form textarea:focus {
+    border-color: var(--gold);
+    box-shadow: 0 0 0 3px rgba(199, 166, 110, .12);
+}
+
+.rsvp-form textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+.rsvp-form input::placeholder,
+.rsvp-form textarea::placeholder {
+    color: #b49b98;
+    font-size: 10px;
+}
+
+.attendance-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.option {
+    position: relative;
+    cursor: pointer;
+}
+
+.option input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+}
+
+.option span {
+    display: block;
+    padding: 16px 8px;
+    color: var(--burgundy);
+    background: #f9eeee;
+    border: 1px solid #ead7d3;
+    text-align: center;
+    font-size: 10px;
+    transition: .3s ease;
+}
+
+.option:hover span {
+    border-color: var(--gold);
+}
+
+.option input:checked + span {
+    color: var(--ivory);
+    background: var(--burgundy);
+    border-color: var(--gold);
+}
+
+.option input:focus-visible + span {
+    outline: 2px solid var(--dark-gold);
+    outline-offset: 3px;
+}
+
+.submit-btn {
+    display: block;
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    padding: 17px;
+    margin-top: 32px;
+    color: var(--ivory);
+    background: var(--burgundy);
+    border: 1px solid var(--gold);
+    font-size: 9px;
+    font-weight: 400;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: .35s ease;
+}
+
+.submit-btn:hover {
+    color: var(--deep-burgundy);
+    background: var(--gold);
+}
+
+.messages {
+    max-width: 560px;
+    margin: 25px auto 0;
+    text-align: center;
+}
+
+.messages p {
+    padding: 17px;
+    color: var(--burgundy);
+    background: var(--ivory);
+    border: 1px solid var(--gold);
+    font-size: 11px;
+    line-height: 1.8;
+}
+
+.messages .error {
+    color: #9a3535;
+    border-color: #b75a5a;
+}
+
+
+/* =========================================
+   THANK YOU FOOTER
+   ========================================= */
+
+.thankyou-section {
+    position: relative;
+    overflow: hidden;
+    padding: 110px 7%;
+    text-align: center;
+    color: var(--ivory);
+    background:
+        linear-gradient(rgba(65, 18, 36, .32), rgba(65, 18, 36, .55)),
+        url('../images/marble.jpg') center / cover no-repeat;
+}
+
+.thankyou-section::before {
+    content: "";
+    position: absolute;
+    inset: 13px;
+    border: 1px solid rgba(235, 211, 169, .65);
+    pointer-events: none;
+}
+
+.thankyou-section .small-label {
+    position: relative;
+    color: var(--champagne);
+}
+
+.thankyou-section h2 {
+    position: relative;
+    color: var(--ivory);
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(60px, 8vw, 88px);
+    font-weight: 400;
+    margin: 25px 0;
+}
+
+.thankyou-section p {
+    position: relative;
+    max-width: 450px;
+    margin: auto;
+    color: #fff1e9;
+    font-size: 11px;
+    line-height: 2.5;
+    font-weight: 300;
+}
+
+.thankyou-section h3 {
+    position: relative;
+    color: var(--champagne);
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    font-weight: 400;
+    margin: 35px 0 18px;
+}
+
+.footer-date {
+    position: relative;
+    display: block;
+    color: var(--ivory);
+    font-size: 9px;
+    letter-spacing: 5px;
+}
+
+.footer-line {
+    position: relative;
+    width: 55px;
+    height: 1px;
+    background: var(--gold);
+    margin: 35px auto;
+}
+
+.thankyou-section > small {
+    position: relative;
+    color: var(--champagne);
+    font-size: 8px;
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   ANIMATION
+   ========================================= */
+
+@keyframes heroAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+/* =========================================
+   TABLET
+   ========================================= */
+
+@media (max-width: 900px) {
+    .section {
+        padding: 85px 6%;
+    }
+
+    .couple-photo {
+        height: 570px;
+    }
+
+    .family-grid {
+        gap: 20px;
+    }
+
+    .countdown-grid {
+        gap: 20px;
+    }
+}
+
+
+/* =========================================
+   MOBILE
+   ========================================= */
+
+@media (max-width: 650px) {
+    .hero {
+        padding: 20px 14px;
+    }
+
+    .hero-content {
+        padding: 48px 18px;
+    }
+
+    .arabic {
+        font-size: 23px;
+        margin-bottom: 28px;
+    }
+
+    .eyebrow {
+        font-size: 8px;
+        letter-spacing: 3px;
+    }
+
+    .invite-text {
+        font-size: 10px;
+    }
+
+    .hero h1 {
+        font-size: clamp(62px, 16vw, 85px);
+    }
+
+    .hero-date {
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .hero-bottom {
+        font-size: 7px;
+        letter-spacing: 3px;
+        bottom: 42px;
+    }
+
+    .section {
+        padding: 75px 6%;
+    }
+
+    .section-heading {
+        margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+        font-size: 46px;
+    }
+
+    .family-grid {
+        grid-template-columns: 1fr;
+        max-width: 390px;
+        gap: 22px;
+    }
+
+    .family-card {
+        padding: 45px 20px;
+    }
+
+    .family-card h3 {
+        font-size: 36px;
+    }
+
+    .couple-section {
+        padding: 65px 6%;
+    }
+
+    .couple-photo {
+        height: min(125vw, 500px);
+        min-height: 360px;
+    }
+
+    .couple-image {
+        object-position: center center;
+    }
+
+    .couple-caption {
+        bottom: 35px;
+    }
+
+    .couple-caption h2 {
+        font-size: 43px;
+    }
+
+    .couple-caption span {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .countdown-grid {
+        grid-template-columns: repeat(2, minmax(0, 110px));
+        gap: 22px;
+    }
+
+    .count-box {
+        padding: 25px 10px;
+    }
+
+    .count-box h3 {
+        font-size: 38px;
+    }
+
+    .event-card {
+        padding: 48px 22px;
+    }
+
+    .event-card h3 {
+        font-size: 40px;
+    }
+
+    .event-detail {
+        gap: 15px;
+    }
+
+    .event-detail p {
+        font-size: 10px;
+    }
+
+    .rsvp-form {
+        padding: 35px 22px;
+    }
+
+    .attendance-options {
+        grid-template-columns: 1fr;
+    }
+
+    .thankyou-section {
+        padding: 90px 8%;
+    }
+
+    .thankyou-section h2 {
+        font-size: 65px;
+    }
+
+    .thankyou-section h3 {
+        font-size: 40px;
+    }
+
+    .marble-section {
+        background-attachment: scroll;
+    }
+}
+
+
+/* =========================================
+   SMALL PHONES
+   ========================================= */
+
+@media (max-width: 380px) {
+    .hero h1 {
+        font-size: 58px;
+    }
+
+    .hero-content {
+        padding: 42px 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 40px;
+    }
+
+    .countdown-grid {
+        grid-template-columns: repeat(2, minmax(0, 100px));
+        gap: 20px;
+    }
+
+    .couple-photo {
+        min-height: 330px;
+    }
+
+    .rsvp-form {
+        padding: 28px 16px;
+    }
+}
+
+
+/* =========================================
+   ACCESSIBILITY
+   ========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+
+/* RSVP SUCCESS MESSAGE */
+
+.rsvp-success {
+    max-width: 560px;
+    margin: auto;
+    padding: 65px 35px;
+    text-align: center;
+    background: rgba(255, 250, 246, .97);
+    border: 1px solid var(--gold);
+    box-shadow: 0 18px 55px rgba(80, 31, 45, .1);
+}
+
+.success-ornament {
+    color: var(--gold);
+    font-size: 32px;
+}
+
+.rsvp-success h3 {
+    margin: 18px 0;
+    color: var(--burgundy);
+    font-family: 'Great Vibes', cursive;
+    font-size: 58px;
+    font-weight: 400;
+}
+
+.rsvp-success p {
+    margin: 10px 0;
+    color: var(--muted);
+    font-size: 11px;
+    line-height: 2;
+}
+
+.success-names {
+    display: block;
+    margin-top: 30px;
+    color: var(--burgundy);
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+}
+
