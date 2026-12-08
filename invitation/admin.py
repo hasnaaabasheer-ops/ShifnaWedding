@@ -10,6 +10,7 @@ class RSVPAdmin(admin.ModelAdmin):
         'name',
         'attendance',
         'number_of_guests',
+        'message',
         'created_at',
     )
 
@@ -18,3 +19,11 @@ class RSVPAdmin(admin.ModelAdmin):
     search_fields = ('name', 'message')
 
     readonly_fields = ('created_at',)
+
+    fields = (
+        'name',
+        'attendance',
+        'number_of_guests',
+        'message',
+        'created_at',
+    )
