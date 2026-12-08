@@ -361,6 +361,16 @@ a {
     box-shadow: 0 20px 65px rgba(20, 5, 12, .35);
 }
 
+.couple-photo {
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(83, 25, 45, 0.48),
+            rgba(83, 25, 45, 0.48)
+        ),
+        url("../images/couple.jpg") center / cover no-repeat;
+}
+
 .couple-image {
     position: absolute;
     z-index: 0;
