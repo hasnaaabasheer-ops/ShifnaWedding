@@ -10,18 +10,30 @@ document.addEventListener("DOMContentLoaded", function () {
             openButton.textContent = "INVITATION OPENED";
             openButton.disabled = true;
         }
-        
-        openButton.addEventListener("click", function () {
+
+        openButton.addEventListener("click", async function () {
             invitationContent.classList.remove("hidden");
             openButton.textContent = "INVITATION OPENED";
             openButton.disabled = true;
+
+            // Start wedding music
+            const music = document.getElementById("weddingMusic");
+
+            if (music) {
+                try {
+                    await music.play();
+                } catch (error) {
+                    console.log("Music could not start:", error);
+                }
+            }
 
             invitationContent.scrollIntoView({
                 behavior: "smooth",
                 block: "start"
             });
         });
-    } else {
+    }
+    else {
         console.error("Open invitation button or invitation content was not found.");
     }
 
