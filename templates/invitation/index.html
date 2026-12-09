@@ -34,8 +34,7 @@
 
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Shifna &amp; Shinsar | Wedding Invitation">
-    <meta name="twitter:description"
-        content="Join us on 24 December 2026 at K K M Auditorium.">
+    <meta name="twitter:description" content="Join us on 24 December 2026 at K K M Auditorium.">
     <meta name="twitter:image" content="https://shifna-wedding.onrender.com/static/images/wedding-preview.jpg">
 </head>
 
@@ -50,19 +49,19 @@
             <div class="hero-content">
                 <p class="arabic">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
 
-                <span class="eyebrow">TOGETHER WITH THEIR FAMILIES</span>
+                <span class="eyebrow">In the name of Allah, the Most Gracious, the Most Merciful</span>
 
                 <p class="invite-text">
-                    Request the pleasure of your company
-                    as they celebrate the beginning of
-                    their beautiful journey together.
+                    WEDDING INVITATION
                 </p>
 
+
                 <h1>
-                    Shifna
-                    <span>&amp;</span>
-                    Shinsar
+                    <span class="name-line">Shifna</span>
+                    <span class="name-amp">&amp;</span>
+                    <span class="name-line">Shinsar</span>
                 </h1>
+
 
                 <div class="hero-ornament"><span>✧</span></div>
 
@@ -98,9 +97,12 @@
                     <div class="gold-line"></div>
                     <p>Beloved daughter of</p>
 
-                    <p>Abdul Basheer</p>
+                    <p>Abdul Basheer & Mymoona</p>
 
-                    <p>Mymoona</p>
+                    <p>Kuttiyil(H)</p>
+                    <p>Chenakkalangadi</p>
+
+
                     <p class="family-address">With love and blessings</p>
                 </article>
 
@@ -111,9 +113,12 @@
                     <div class="gold-line"></div>
                     <p>Beloved son of</p>
 
-                    <p>Abdul Latheef</p>
-                    
-                    <p>Sabira</p>
+                    <p>Abdul Latheef & Sabira</p>
+
+                    <p>Chuttam veettil(H)</p>
+                    <p>Pallippadi</p>
+
+
                     <p class="family-address">With love and blessings</p>
                 </article>
             </div>
@@ -240,10 +245,7 @@
 
             <div class="rsvp-success">
                 <span class="success-ornament">✧</span>
-                <h3>Thank You!</h3>
                 <p>Your response has been received.</p>
-                <p>We are grateful for your love and blessings.</p>
-                <span class="success-names">Shifna &amp; Shinsar</span>
             </div>
 
             {% else %}
@@ -312,11 +314,64 @@
 
             <div class="footer-line"></div>
             <small>MADE WITH LOVE</small>
+            <p>BEST COMPLIMENTS: SAFVAN , HASNA , HAMNA</p>
         </section>
 
     </main>
 
     <script src="{% static 'js/script.js' %}"></script>
+
+
+    <!-- WEDDING BACKGROUND MUSIC -->
+    <audio id="weddingMusic" loop preload="none">
+        <source src="{% static 'audio/wedding-song.mp3' %}" type="audio/mpeg">
+    </audio>
+
+    <button id="musicToggle" class="music-toggle" type="button" aria-label="Play wedding music" title="Play music">
+        <span id="musicIcon">♫</span>
+    </button>
+
+
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const music = document.getElementById("weddingMusic");
+            const button = document.getElementById("musicToggle");
+            const icon = document.getElementById("musicIcon");
+
+            button.addEventListener("click", async function () {
+                if (!music.paused) {
+                    music.pause();
+                    return;
+                }
+
+                try {
+                    await music.play();
+                } catch (error) {
+                    if (error.name !== "AbortError") {
+                        console.error("Music playback error:", error);
+                    }
+                }
+            });
+
+            music.addEventListener("play", function () {
+                button.classList.add("playing");
+                icon.textContent = "Ⅱ";
+                button.title = "Pause music";
+            });
+
+            music.addEventListener("pause", function () {
+                button.classList.remove("playing");
+                icon.textContent = "♫";
+                button.title = "Play music";
+            });
+        });
+
+
+    </script>
+
+    
+
 
 
 </body>

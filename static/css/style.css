@@ -1166,3 +1166,246 @@ a {
     font-size: 38px;
 }
 
+
+
+
+/* FLOATING WEDDING MUSIC BUTTON */
+.music-toggle {
+    position: fixed;
+    right: 22px;
+    bottom: 25px;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.65);
+    background: rgba(100, 28, 53, 0.82);
+    color: #f5dfb0;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    cursor: pointer;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.music-toggle:hover {
+    transform: scale(1.1);
+    background: rgba(100, 28, 53, 0.96);
+}
+
+.music-toggle.playing {
+    animation: musicPulse 2s infinite ease-in-out;
+}
+
+@keyframes musicPulse {
+    0%, 100% {
+        box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(100, 28, 53, 0.12);
+    }
+}
+
+@media (max-width: 600px) {
+    .music-toggle {
+        width: 46px;
+        height: 46px;
+        right: 15px;
+        bottom: 18px;
+    }
+}
+
+
+
+.hero h1 {
+    color: var(--champagne);
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(68px, 10vw, 110px);
+    font-weight: 400;
+    line-height: 1;
+    margin: 25px 0;
+    text-shadow: 0 3px 20px rgba(54, 14, 30, .3);
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--champagne);
+    font-size: .65em;
+    margin: 5px 0;
+}
+/* ------------------------------------------------------------------- */
+
+
+/* BISMILLAH ENGLISH MEANING */
+.hero-content .eyebrow {
+    font-size: 16px;
+}
+
+.hero-content p.arabic {
+    font-size: 44px !important;
+    line-height: 1.8 !important;
+    font-weight: 500;
+}
+
+
+/* WEDDING INVITATION TEXT */
+.hero-content p.invite-text {
+    font-size: 19px !important;
+    line-height: 1.4;
+}
+
+/* WEDDING DATE */
+.hero-content p.hero-date {
+    font-size: 16px !important;
+    line-height: 1.2;
+}
+
+/* HERO BOTTOM TEXT */
+.hero-bottom {
+    font-size: 16px !important;
+    line-height: 1;
+}
+
+
+/* WITH LOVE AND BLESSINGS */
+.section-heading .small-label {
+    font-size: 18px !important;
+}
+
+/* TWO FAMILIES, ONE BEAUTIFUL CELEBRATION */
+.section-heading p {
+    font-size: 20px !important;
+    line-height: 1.8 !important;
+}
+
+
+
+
+/* FAMILY CARD LABELS */
+.family-card .card-label {
+    font-size: 15px !important;
+}
+
+/* FAMILY DETAILS */
+.family-card p {
+    font-size: 17px !important;
+    line-height: 1.7 !important;
+}
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   UPDATED TEXT SIZES
+   Shifna & Shinsar Wedding Invitation
+   ========================================= */
+
+/* Bismillah */
+.arabic {
+    font-size: 44px !important;
+}
+
+/* English meaning below Bismillah */
+.hero-content .eyebrow {
+    font-size: 16px !important;
+}
+
+/* Invitation paragraph */
+.hero-content p.invite-text {
+    font-size: 19px !important;
+}
+
+/* Wedding date */
+.hero-content p.hero-date {
+    font-size: 16px !important;
+}
+
+/* Bottom hero text */
+.hero-bottom {
+    font-size: 16px !important;
+}
+
+/* Section labels */
+.section-heading .small-label {
+    font-size: 18px !important;
+}
+
+/* Section descriptions */
+.section-heading p {
+    font-size: 20px !important;
+}
+
+/* Family card labels */
+.family-card .card-label {
+    font-size: 15px !important;
+}
+
+/* Family card details */
+.family-card p {
+    font-size: 17px !important;
+}
+
+/* Countdown labels */
+.count-box span {
+    font-size: 14px !important;
+}
+
+/* Couple photo caption */
+.couple-caption span {
+    font-size: 14px !important;
+}
+
+/* RSVP option labels */
+.option span {
+    font-size: 14px !important;
+}
+
+/* Footer date */
+.footer-date {
+    font-size: 14px !important;
+}
+
+/* Thank-you section label */
+.thankyou-section .small-label {
+    font-size: 18px !important;
+}
+
+/* Keep family names unchanged */
+.family-card h3 {
+    font-size: 40px;
+}
+
+/* Keep decorative elements unchanged */
+.photo-fallback span {
+    font-size: 40px;
+}
+
+
+
+
+
+
+
+
+
+/* Medium size for all paragraph text */
+p {
+    font-size: 16px !important;
+    line-height: 1.8;
+}
+
+/* Thank You heading */
+.thankyou-section h2 {
+    font-size: 36px !important;
+}
