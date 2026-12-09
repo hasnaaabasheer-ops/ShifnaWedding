@@ -1409,3 +1409,50 @@ p {
 .thankyou-section h2 {
     font-size: 36px !important;
 }
+
+@media (max-width: 600px) {
+    .arabic {
+        white-space: nowrap;
+        font-size: 44px !important;
+        max-width: 100%;
+    }
+}
+
+
+
+@font-face {
+    font-family: 'DiwaniLetter';
+    src: url('../fonts/diwani-letter.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+.arabic {
+    font-family: 'DiwaniLetter', serif !important;
+}
+
+
+
+
+
+
+.name-line {
+    display: block;
+    margin-bottom: 30px;
+}
+
+.name-amp {
+    display: block;
+    margin-bottom: 30px;
+}
+
+
+.hero-content h1 .name-line {
+    display: block !important;
+    margin-bottom: 45px !important;
+}
+
+.hero-content h1 .name-amp {
+    display: block !important;
+    margin-bottom: 45px !important;
+}

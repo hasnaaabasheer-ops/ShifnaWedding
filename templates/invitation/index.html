@@ -36,6 +36,11 @@
     <meta name="twitter:title" content="Shifna &amp; Shinsar | Wedding Invitation">
     <meta name="twitter:description" content="Join us on 24 December 2026 at K K M Auditorium.">
     <meta name="twitter:image" content="https://shifna-wedding.onrender.com/static/images/wedding-preview.jpg">
+
+
+    <!-- Amiri arabic font style  -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&display=swap" rel="stylesheet">
 </head>
 
 
@@ -58,7 +63,9 @@
 
                 <h1>
                     <span class="name-line">Shifna</span>
+                    
                     <span class="name-amp">&amp;</span>
+                
                     <span class="name-line">Shinsar</span>
                 </h1>
 
@@ -334,12 +341,19 @@
 
 
 
+
     <script>
         document.addEventListener("DOMContentLoaded", function () {
             const music = document.getElementById("weddingMusic");
             const button = document.getElementById("musicToggle");
             const icon = document.getElementById("musicIcon");
 
+            // Automatically attempt to play music when website opens
+            music.play().catch(function (error) {
+                console.log("Autoplay was blocked. Tap the music button to play.");
+            });
+
+            // Play and pause button
             button.addEventListener("click", async function () {
                 if (!music.paused) {
                     music.pause();
@@ -349,30 +363,25 @@
                 try {
                     await music.play();
                 } catch (error) {
-                    if (error.name !== "AbortError") {
-                        console.error("Music playback error:", error);
-                    }
+                    console.error("Music playback error:", error);
                 }
             });
 
+            // Update button when music starts
             music.addEventListener("play", function () {
                 button.classList.add("playing");
                 icon.textContent = "Ⅱ";
                 button.title = "Pause music";
             });
 
+            // Update button when music stops
             music.addEventListener("pause", function () {
                 button.classList.remove("playing");
                 icon.textContent = "♫";
                 button.title = "Play music";
             });
         });
-
-
     </script>
-
-    
-
 
 
 </body>
